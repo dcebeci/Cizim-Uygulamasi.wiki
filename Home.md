@@ -1,4 +1,6 @@
-Welcome to the Cizim-Uygulamasi wiki!
+
 
 ![Örnek 1](https://hizliresim.com/IM91zr)
-![Örnek 2](https://hizliresim.com/cjwukU)
+[url=https://hizliresim.com/cjwukU][img]https://i.hizliresim.com/cjwukU.png[/img][/url]
+
+[url=https://hizliresim.com/cjwukU][img]https://i.hizliresim.com/cjwukU.png[/img][/url]
